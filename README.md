@@ -1,16 +1,16 @@
-## Hi there 👋
+I'm **Matteo Meciani**, pursuing an MSc in
+[Computational Science and Engineering](https://cse.ethz.ch/)
+at [ETH Zürich](https://ethz.ch/).
 
-<!--
-**matteomeciani/matteomeciani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Previously, I studied **Mathematical Engineering** at
+[Politecnico di Milano](https://www.polimi.it/),
+with an Erasmus exchange at [UPM](https://www.upm.es/).
 
-Here are some ideas to get you started:
+Currently researching **Scientific Machine Learning**
+and working as a Teaching Assistant at ETH Zürich.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main interests are **High-Performance Computing,
+Machine Learning and Scientific Computing**,
+particularly GPU programming and neural operators.
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/mmeciani/).
