@@ -6,4 +6,4 @@ Currently researching **Scientific Machine Learning** and working as a Teaching 
 
 My main interests are **High-Performance Computing, Machine Learning and Scientific Computing**, particularly GPU programming and neural operators.
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/mmeciani/).
+Find out more about me on my [personal website](https://matteomeciani.github.io/) or connect with me on [LinkedIn](https://www.linkedin.com/in/mmeciani/).
